@@ -1,6 +1,6 @@
 # Appendix A: Source Verification Ledger
 
-Each source is recorded with the level at which it was actually read: full text, abstract or publisher page, or record located. The entries below were moved with their chapter from *Vision Down, Build Up* (its Appendix A, Section A.7, DNHA-T50, 2 December 2026); "Chapter 6, Section 6.x" in them names that manuscript's former chapter, now Chapters 3, 4, 6, 7, 8 and 9 here. TODO: entries for the literature review (Chapter 2) are added by the research pass.
+Each source is recorded with the level at which it was actually read: full text, abstract or publisher page, or record located. The entries below were moved with their chapter from *Vision Down, Build Up* (its Appendix A, Section A.7, DNHA-T50, 2 December 2026); "Chapter 6, Section 6.x" in them names that manuscript's former chapter, now Chapters 3, 4, 6, 7, 8 and 9 here. Section A.2 records the sources of the literature review (Chapter 2).
 
 ## A.1 Moved with the system model (DNHA-T50, 2 December 2026; moved by DNHA-T54, 3 December 2026)
 
@@ -33,3 +33,20 @@ Chapter 6, added by DNHA-T50, cites seventeen works not cited before. The presen
 
 **Located but not cited.** Fischer, Lynch and Paterson (1985), on the impossibility of consensus with one faulty process (abstract read by an agent; not needed for the argument); Brewer (2012), "CAP twelve years later" (read only as a republication through a summarising tool); the 2011 edition of ISO/IEC/IEEE 42010 (scope and contents preview only; the 2022 edition is cited).
 
+## A.2 Literature review sources (DNHA-T52, 3 December 2026)
+
+Chapter 2 and the chapters that draw on it cite forty-six works beyond those of A.1. The research pass numbered its sources R1 to R55; eight of them (R1, R2, R4, R9, R11, R13, R37 and R53) are works already recorded in A.1, at a level that stands, and one (R55) is listed and not cited. The pass used three levels. **Text-read:** the source's own text was opened and the claim seen. **Abstract-read:** the publisher, index or arXiv record and the abstract were opened; the paper was not read, and claims are confined to the abstract. **Unretrieved:** not opened; the work supports no claim. Extraction of text from PDF files failed in the pass, so no PDF paper was read in full. Quotations in the text from text-read sources (R46, R48) were transcribed from the pass's notes, and a writer must open the passage again before quoting more. Titles, journals, volumes and pages of works with a DOI were checked against the Crossref record on 3 December 2026 where the Crossref record agreed with the review.
+
+**Text-read (11).** Web documents and one blog post: Sanfilippo (n.d.), "Is Redlock safe?" (R3); Kubernetes, "Leases" (R6); Nolan (n.d.), SRE book chapter 23 (R7); PostgreSQL, "The locking clause" (R16); Microsoft, "Table hints" (R17); Anderson (2020), Tailscale blog (R38; a vendor article, not peer reviewed); Kubernetes, "Assigning pods to nodes" (R41); Microsoft, "RESTORE VERIFYONLY" (R46); Microsoft, "Use marked transactions" (R47); Google, SRE book, "Data integrity" (R48); Hadfield et al. (2025), Anthropic Engineering (R52; a vendor report, not peer reviewed).
+
+**Abstract-read (30).** Davis, Demirbas and Deng (2025), an arXiv preprint (R5); Lamport (1998) (R8); Howard and Mortier (2020) (R10); Brewer (2012) (R12); Schwarzkopf et al. (2013) (R14); Verma et al. (2015) (R15); Helland (2012) (R18); Wang et al. (2021) (R19); Kraft et al. (2022), preprint (R21); Chandra and Toueg (1996) (R22); Hayashibara et al. (2004) (R23); Das et al. (2002) (R24); Dadgar et al. (2018) (R25); Lamport (1978) (R26); Corbett et al. (2013) (R28); Fox and Brewer (1999) (R29); Bronson et al. (2021) (R30); Raghavan et al. (2007), whose "token bucket" wording was not confirmed (R31); Balegas et al. (2015), preprint (R32); Roy et al. (2015) (R33); Donenfeld (2017) (R34); Ward and Beyer (2014) (R36); Keränen et al. (2018), RFC 8445 (R39); Reddy et al. (2020), RFC 8656 (R40); Ullah et al. (2023) (R42); Rae et al. (2013) (R44); Zhang et al. (2021) (R45); Wu et al. (2023), Hong et al. (2023) and Cemri et al. (2025), all arXiv preprints whose venues were not confirmed (R49 to R51). The timing requirement in Ongaro and Ousterhout (R9) was not retrieved in the pass; A.1's reading of the extended version stands.
+
+**Record only (3).** Lipp, Blanchet and Bhargavan (2019) (R35); Helland (2007), whose claim was not confirmed (R20); Kulkarni et al. (2014), whose record was read and whose claims come from a blog summary read in full at https://muratbuffalo.blogspot.com/2014/07/hybrid-logical-clocks.html (R27).
+
+**Unretrieved, cited without a claim (2).** Vaño et al. (2023) (R43); O'Neil (1986) (R54).
+
+**Listed by the pass and not cited.** Beldi, "Fault-tolerant and transactional stateful serverless workflows" (arXiv:2010.06706; R55; unretrieved). Lamport (2001) (R53) is cited at the level recorded in A.1, not the pass's.
+
+**Not found.** No peer-reviewed study of leases with fencing tokens for coding-agent fleets, and none of quota pacing across machines for such fleets, was found. The search was bounded, and the result is stated in Chapter 2, Section 2.11, as a limit of the search.
+
+**Findings that are not citations.** The engineering findings recorded in Chapter 2, Section 2.12 (restore rewinding fencing counters, the unfenced commit path, the independent restores of two databases, the 24-hour recovery point, unauthenticated TLS, the static offline margin, the daemon-held lease, plain SQL passwords in a configuration file) come from the pass's reading of the Orchestrator's design and code as of 3 December 2026, not from the literature, and are design observations. They were not re-checked against the code when this manuscript was drafted.

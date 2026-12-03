@@ -3,7 +3,7 @@
 *Coordinating Autonomous AI Coding Agents Across Personal Machines with a Single Serialized Writer* (subtitle draft)
 
 **Author:** MindAttic.
-**Status:** Scaffold (DNHA-T52). Chapters 3, 4, 6 to 10 hold material moved from *Vision Down, Build Up* (its former Chapter 6, "Hardware Is a Level Too", DNHA-T50) with its seventeen sources; the rest are placeholders. Chapter 2 and the reference list are being filled by a separate research pass.
+**Status:** Scaffold (DNHA-T52). Chapters 3, 4, 6 to 10 hold material moved from *Vision Down, Build Up* (its former Chapter 6, "Hardware Is a Level Too", DNHA-T50) with its seventeen sources; Chapter 2 (literature review, research pass 1) and the reference list are drafted, and the TODOs in Chapters 3, 4, 6, 7 and 9 that depended on them are filled (DNHA-T52). Chapters 1 and 5 and the front matter are still placeholders, and the pre-registration in Chapter 8 is still to be written.
 
 ## Thesis in one paragraph (draft)
 
@@ -15,7 +15,7 @@ The capacity that executes a plan of nested tickets (a mesh of one owner's machi
 |---|---|
 | `00-front-matter.md` | Title, abstract (placeholder), relation to *Vision Down, Build Up*, supplementary data |
 | `01-introduction.md` | Chapter 1: Introduction (placeholder) |
-| `02-literature.md` | Chapter 2: Literature Review (research pass) |
+| `02-literature.md` | Chapter 2: Literature Review (11 areas and the gaps) |
 | `03-system-model.md` | Chapter 3: System Model (moved material) |
 | `04-coordination.md` | Chapter 4: Coordination: Leases, Fencing and a Single Writer (moved material) |
 | `05-membership-and-failure.md` | Chapter 5: Membership and Failure (placeholder) |
