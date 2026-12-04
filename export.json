@@ -1,0 +1,18 @@
+{
+  // MindAttic.Export bundle definition for the manuscript.
+  // Run: scripts\export.ps1   (or: mindattic-export --config export.json)
+  "title": "Lease-Fenced Agent Mesh",
+  "subtitle": "Coordinating LLM coding agents across machines with fenced leases on one shared store",
+  "author": "Ryan DeBraal",
+  "description": "",
+  "keywords": [],
+  "sources": [ "chapters/*.md" ],
+  "outputDirectory": "exports",
+  "fileBaseName": "LEASE_FENCED_AGENT_MESH",
+  "formats": [ "txt", "md", "docx", "pdf", "epub" ],
+  "profile": "letter",
+  "toc": true,
+  "docxPageNumbers": true,
+  "headingStyle": "em-dash",
+  "math": true
+}
