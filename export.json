@@ -1,0 +1,18 @@
+{
+  // MindAttic.Export bundle definition for the manuscript.
+  // Run: scripts\export.ps1   (or: mindattic-export --config export.json)
+  "title": "Mesh Network Orchestration",
+  "subtitle": "Coordinating Autonomous AI Coding Agents Across Personal Machines with a Single Serialized Writer",
+  "author": "MindAttic",
+  "description": "",
+  "keywords": [],
+  "sources": [ "chapters/*.md" ],
+  "outputDirectory": "D:\Projects\MindAttic\ePub\MindAttic\MESH-NETWORK-ORCHESTRATION",
+  "fileBaseName": "MESH-NETWORK-ORCHESTRATION",
+  "formats": [ "txt", "md", "docx", "pdf", "epub" ],
+  "profile": "letter",
+  "toc": true,
+  "docxPageNumbers": true,
+  "headingStyle": "em-dash",
+  "math": true
+}
