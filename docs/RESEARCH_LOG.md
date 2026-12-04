@@ -23,3 +23,15 @@ Refinements:
 - **R1.** Shared observation needs its own refresh path. It must not depend on whether a local feed happens to be live.
 - **R2.** A capability that is off by default is, to its user, a capability that does not exist. Defaults decide what a mesh is.
 - **R3.** Push is an optimisation over a poll that is always running. It is never the only way state arrives.
+
+**M2. 2026-12-03: Not every store moves to the shared server.** The owner kept some application databases on one machine. Moving them to the shared server was not wanted yet. A peer machine still had to reach them.
+
+The machine's database engine now accepts network connections on one fixed port. Its firewall admits only the private overlay network's address range. The engine accepts the database's own logins as well as Windows sign-in, because the machines share no domain.
+
+Each peer gets its own login on that machine, scoped to the application databases. Its password is generated on the machine that hosts the database and is never printed. It travels only over the overlay network. The engine's built-in administrator login stays disabled.
+
+The same login was verified from the host by address and by its overlay name, and both connected. The host's plain name resolved to its home-network address, which the firewall does not admit. So a peer must address the host by its overlay name.
+
+Refinements:
+- **R4.** Shared state goes to the shared store. Data that one machine owns can stay on that machine, reached as a peer, provided the access is per peer and limited to the overlay network.
+- **R5.** A peer names a host by the host's overlay identity, never by a local network name. The same name must work from anywhere, and the firewall that trusts the overlay must be the one that is reached.
