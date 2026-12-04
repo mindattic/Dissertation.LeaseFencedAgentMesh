@@ -29,4 +29,4 @@ The capacity that executes a plan of nested tickets (a mesh of one owner's machi
 
 ## Export
 
-`powershell -File scripts\export.ps1` (the shim finds `Tools\` in the Dissertations repo). Settings: `export.json`; word counts and publishing: `academic.json`.
+`powershell -File scripts\export.ps1` (the shim finds `Dissertation.Tools` beside this repo). Settings: `export.json`; word counts and publishing: `academic.json`.

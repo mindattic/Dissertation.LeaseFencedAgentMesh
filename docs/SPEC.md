@@ -5,7 +5,7 @@ status: living
 # Mesh Network Orchestration — Product specification
 
 > The complete product, written down before it is built. `docs/RELEASE.md` says which part of it the milestone
-> delivers. Ticket IDs are assigned when the manuscript's tickets are filed (see the monorepo README); until then
+> delivers. Ticket IDs are assigned when the manuscript's tickets are filed in this repo; until then
 > the work is tracked under DNHA-T52.
 
 ## 1. Product definition
@@ -32,3 +32,4 @@ and Markdown and submitted.
 | Date | Change | Ticket |
 |---|---|---|
 | 2026-12-03 | Scaffolded; hardware chapter of *Vision Down, Build Up* moved in with its sources | DNHA-T52 / DNHA-T54 |
+| 2026-12-03 | Moved out of the Dissertations monorepo into its own repo, Dissertation.LeaseFencedAgentMesh, like every other dissertation (title still to be settled); research log added | DNHA-T56 |
