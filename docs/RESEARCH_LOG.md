@@ -10,12 +10,11 @@ These are dated findings from the running system, cited from the manuscript as a
 4. **Claims held as described.** A claim is a single conditional update on the store's own clock, with a lease, a grace period and a fencing generation. Both closing a ticket and pushing code check that generation.
 
 Changes made in response:
-- Landed the same day:
-  - A machine shares its sessions with paired peers by default on its first join. An owner's later opt-out is remembered and never reversed by a re-join.
-  - The dashboard re-reads on its own timer.
-- In progress:
-  - Peers send each other direct notifications on join, leave and session start/stop, with the poll kept as the fallback.
-  - Every shared remote session opens as a tab automatically.
+All four landed the same day (v411 to v413):
+- A machine shares its sessions with paired peers by default on its first join. An owner's later opt-out is remembered and never reversed by a re-join.
+- The dashboard re-reads on its own timer.
+- Peers send each other direct notifications on join, leave, session start/stop and sharing changes. Bursts are combined into one notification, and the poll stays as the fallback.
+- Every shared remote session opens as a tab automatically. A tab the user closed stays closed until its session restarts.
 
 None of these is yet measured on two real machines.
 
