@@ -8,8 +8,8 @@
   },
   "publish": {
     "directory": "exports",
-    "name": "Mesh Network Orchestration",
+    "name": "Lease-Fenced Agent Mesh",
     "formats": [ "pdf", "docx", "md" ],
-    "pages": "docs/mesh-network-orchestration.md"
+    "pages": "docs/lease-fenced-agent-mesh.md"
   }
 }

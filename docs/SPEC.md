@@ -2,7 +2,7 @@
 layer: spec
 status: living
 ---
-# Mesh Network Orchestration — Product specification
+# Lease-Fenced Agent Mesh — Product specification
 
 > The complete product, written down before it is built. `docs/RELEASE.md` says which part of it the milestone
 > delivers. Ticket IDs are assigned when the manuscript's tickets are filed in this repo; until then

@@ -2,7 +2,7 @@
 layer: release
 status: living
 ---
-# Mesh Network Orchestration — Release charter
+# Lease-Fenced Agent Mesh — Release charter
 
 > The one finish line this manuscript is working toward.
 
@@ -19,5 +19,5 @@ writer (see `docs/BIBLE.md`).
 ## 3. Done when
 1. exists — every chapter is drafted (no "Placeholder" or "TODO" marker left in `chapters/`).
 2. exists — `references/VERIFICATION.md` counts every cited work at a recorded level.
-3. exists — `exports/Mesh Network Orchestration.pdf` holds the final export.
+3. exists — `exports/Lease-Fenced Agent Mesh.pdf` holds the final export.
 4. signoff — the owner approves the subtitle and the submitted text.

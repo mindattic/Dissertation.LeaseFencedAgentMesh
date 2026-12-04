@@ -1,4 +1,4 @@
-# Mesh Network Orchestration
+# Lease-Fenced Agent Mesh
 
 *Subtitle (draft, to be settled): Coordinating Autonomous AI Coding Agents Across Personal Machines with a Single Serialized Writer*
 

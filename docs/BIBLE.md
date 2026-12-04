@@ -2,14 +2,14 @@
 layer: bible
 status: living
 ---
-# Mesh Network Orchestration — Project Bible
+# Lease-Fenced Agent Mesh — Project Bible
 
 > Single source of truth for what this manuscript IS, is NOT, and the rules that keep it coherent.
 > README says how to read and export it; this says how to think about it. The finish line lives in
 > `docs/RELEASE.md`.
 
 ## 1. The one sentence
-*Mesh Network Orchestration* is a dissertation arguing that the machines, sessions and agents that execute a plan of
+*Lease-Fenced Agent Mesh* is a dissertation arguing that the machines, sessions and agents that execute a plan of
 nested tickets can be coordinated across one owner's personal computers without consensus, by leases with fencing
 tokens and one serialized writer, because the plan is decomposed into independent tasks and never names a machine.
 
