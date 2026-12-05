@@ -1,6 +1,6 @@
 # References
 
-Every work below is recorded in the Source Verification Ledger (Appendix A) with the level at which it was read. The list holds the sources of the material moved from *Vision Down, Build Up* (DNHA-T54) and the sources of the literature review (Chapter 2, DNHA-T52). Works marked "Not retrieved" or "record only" support no claim in the text.
+Every work below is recorded in the Source Verification Ledger (Appendix A) with the level at which it was read. The list holds the sources of the material moved from *Vision Down, Build Up* (DNHA-T54) the sources of the literature review (Chapter 2, DNHA-T52) and the sources of Chapter 10 (M.ORCH-T2914). Works marked "Not retrieved" or "record only" support no claim in the text.
 
 Abadi, D. (2012). Consistency tradeoffs in modern distributed database system design: CAP is only part of the story. *Computer, 45*(2), 37–42. https://doi.org/10.1109/MC.2012.33
 
@@ -10,9 +10,13 @@ Anderson, D. (2020, August 21). *How NAT traversal works.* Tailscale. https://ta
 
 Anderson, D. P. (2004). BOINC: A system for public-resource computing and storage. In *Fifth IEEE/ACM International Workshop on Grid Computing* (pp. 4–10). IEEE. https://doi.org/10.1109/GRID.2004.14
 
+Automerge. (n.d.). *Welcome to Automerge*; *Conflicts.* Retrieved 4 December 2026, from https://automerge.org/docs/hello/ and https://automerge.org/docs/reference/documents/conflicts/
+
 Balegas, V., et al. (2015). *Extending eventually consistent cloud databases for enforcing numeric invariants.* arXiv:1503.09052.
 
 Blumofe, R. D., & Leiserson, C. E. (1999). Scheduling multithreaded computations by work stealing. *Journal of the ACM, 46*(5), 720–748. https://doi.org/10.1145/324133.324234
+
+Boulanger, J.-S., Kienzle, J., & Verbrugge, C. (2006). Comparing interest management algorithms for massively multiplayer games. In *Proceedings of 5th ACM SIGCOMM Workshop on Network and System Support for Games (NetGames '06)*. ACM. https://doi.org/10.1145/1230040.1230069
 
 Brewer, E. (2012). CAP twelve years later: How the "rules" have changed. *Computer, 45*(2), 23–29. https://doi.org/10.1109/MC.2012.37
 
@@ -39,6 +43,14 @@ Davis, A. J. J., Demirbas, M., & Deng, L. (2025). *LeaseGuard: Raft leases done 
 Dean, J., & Ghemawat, S. (2004). MapReduce: Simplified data processing on large clusters. In *Proceedings of the 6th Symposium on Operating Systems Design and Implementation (OSDI '04)*. USENIX Association.
 
 Donenfeld, J. A. (2017). WireGuard: Next generation kernel network tunnel. In *Network and Distributed System Security Symposium (NDSS 2017).* https://doi.org/10.14722/ndss.2017.23160
+
+Ellis, C. A., & Gibbs, S. J. (1989). Concurrency control in groupware systems. In *Proceedings of the 1989 ACM SIGMOD International Conference on Management of Data (SIGMOD '89)* (pp. 399–407). ACM. https://doi.org/10.1145/67544.66963
+
+Fette, I., & Melnikov, A. (2011). *The WebSocket Protocol* (RFC 6455). https://www.rfc-editor.org/rfc/rfc6455
+
+Fiedler, G. (2015a, January 5). *State synchronization.* Gaffer On Games. https://gafferongames.com/post/state_synchronization/
+
+Fiedler, G. (2015b, January 4). *Snapshot compression.* Gaffer On Games. https://gafferongames.com/post/snapshot_compression/
 
 Fox, A., & Brewer, E. A. (1999). Harvest, yield, and scalable tolerant systems. In *Proceedings of the Seventh Workshop on Hot Topics in Operating Systems (HotOS-VII)* (pp. 174–178). IEEE. https://doi.org/10.1109/HOTOS.1999.798396
 
@@ -68,6 +80,8 @@ Keränen, A., Holmberg, C., & Rosenberg, J. (2018). *Interactive Connectivity Es
 
 Kleppmann, M. (2016, February 8). *How to do distributed locking.* https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html
 
+Kleppmann, M., Wiggins, A., van Hardenberg, P., & McGranaghan, M. (2019). Local-first software: You own your data, in spite of the cloud. In *Proceedings of the 2019 ACM SIGPLAN International Symposium on New Ideas, New Paradigms, and Reflections on Programming and Software (Onward! 2019)* (pp. 154–178). ACM. https://doi.org/10.1145/3359591.3359737
+
 Kraft, P., et al. (2022). *Apiary: A DBMS-integrated transactional function-as-a-service framework.* arXiv:2208.13068.
 
 Kruchten, P. (1995). The 4+1 view model of architecture. *IEEE Software, 12*(6), 42–50. https://doi.org/10.1109/52.469759
@@ -84,13 +98,19 @@ Lamport, L. (1998). The part-time parliament. *ACM Transactions on Computer Syst
 
 Lamport, L. (2001). Paxos made simple. *ACM SIGACT News, 32*(4), 51–58.
 
+Leach, B. (2017, February 22). *Designing robust and predictable APIs with idempotency.* Stripe. https://stripe.com/blog/idempotency
+
 Lipp, B., Blanchet, B., & Bhargavan, K. (2019). A mechanised cryptographic proof of the WireGuard virtual private network protocol. In *2019 IEEE European Symposium on Security and Privacy (EuroS&P)* (pp. 231–246). https://doi.org/10.1109/EuroSP.2019.00026
+
+Microsoft. (n.d.). *ASP.NET Core SignalR configuration.* Microsoft Learn. Retrieved 4 December 2026, from https://learn.microsoft.com/en-us/aspnet/core/signalr/configuration
 
 Microsoft. (n.d.). *RESTORE VERIFYONLY (Transact-SQL).* Microsoft Learn. https://learn.microsoft.com/en-us/sql/t-sql/statements/restore-statements-verifyonly-transact-sql
 
 Microsoft. (n.d.). *Table hints (Transact-SQL).* Microsoft Learn. https://learn.microsoft.com/en-us/sql/t-sql/queries/hints-transact-sql-table
 
 Microsoft. (n.d.). *Use marked transactions to recover related databases consistently.* Microsoft Learn. https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/use-marked-transactions-to-recover-related-databases-consistently
+
+Nielsen, J. (1993). *Response times: The 3 important limits.* Nielsen Norman Group. https://www.nngroup.com/articles/response-times-3-important-limits/ (Excerpted from *Usability engineering*, Academic Press, 1993.)
 
 Nolan, L. (n.d.). Managing critical state: Distributed consensus for reliability. In *Site reliability engineering* (ch. 23). Google. https://sre.google/sre-book/managing-critical-state/
 
@@ -116,6 +136,10 @@ Sanfilippo, S. (n.d.). *Is Redlock safe?* https://antirez.com/news/101
 
 Schwarzkopf, M., Konwinski, A., Abd-El-Malek, M., & Wilkes, J. (2013). Omega: Flexible, scalable schedulers for large compute clusters. In *Proceedings of EuroSys 2013* (pp. 351–364). ACM. https://doi.org/10.1145/2465351.2465386
 
+Shapiro, M., Preguiça, N., Baquero, C., & Zawirski, M. (2011). Conflict-free replicated data types. In *Stabilization, Safety, and Security of Distributed Systems (SSS 2011)*, Lecture Notes in Computer Science 6976 (pp. 386–400). Springer. https://doi.org/10.1007/978-3-642-24550-3_29
+
+Tailscale. (n.d.). *DERP servers.* Retrieved 4 December 2026, from https://tailscale.com/kb/1232/derp-servers
+
 Thain, D., Tannenbaum, T., & Livny, M. (2005). Distributed computing in practice: The Condor experience. *Concurrency and Computation: Practice and Experience, 17*(2–4), 323–356. https://doi.org/10.1002/cpe.938
 
 Ullah, A., et al. (2023). Orchestration in the cloud-to-things compute continuum: Taxonomy, survey and future directions. *Journal of Cloud Computing, 12*(1). https://doi.org/10.1186/s13677-023-00516-5
@@ -124,6 +148,8 @@ Vaño, R., et al. (2023). Cloud-native workload orchestration at the edge: A dep
 
 Verma, A., et al. (2015). Large-scale cluster management at Google with Borg. In *Proceedings of EuroSys 2015* (pp. 1–17). ACM. https://doi.org/10.1145/2741948.2741964
 
+Wallace, E. (2019, October 16). *How Figma's multiplayer technology works.* Figma. https://www.figma.com/blog/how-figmas-multiplayer-technology-works/
+
 Wang, G., et al. (2021). Consistency and completeness: Rethinking distributed stream processing in Apache Kafka. In *Proceedings of the 2021 International Conference on Management of Data (SIGMOD '21)* (pp. 2602–2613). https://doi.org/10.1145/3448016.3457556
 
 Ward, R., & Beyer, B. (2014). BeyondCorp: A new approach to enterprise security. *;login:, 39*(6). https://research.google/pubs/beyondcorp-a-new-approach-to-enterprise-security/
@@ -131,5 +157,7 @@ Ward, R., & Beyer, B. (2014). BeyondCorp: A new approach to enterprise security.
 Wirth, N. (1971). Program development by stepwise refinement. *Communications of the ACM, 14*(4), 221–227.
 
 Wu, Q., et al. (2023). *AutoGen: Enabling next-gen LLM applications via multi-agent conversation.* arXiv:2308.08155.
+
+Yjs. (n.d.). *Introduction.* Retrieved 4 December 2026, from https://docs.yjs.dev/
 
 Zhang, Y., et al. (2021). Understanding and detecting software upgrade failures in distributed systems. In *Proceedings of the 28th ACM Symposium on Operating Systems Principles (SOSP '21)* (pp. 116–131). https://doi.org/10.1145/3477132.3483577

@@ -50,3 +50,17 @@ Chapter 2 and the chapters that draw on it cite forty-six works beyond those of 
 **Not found.** No peer-reviewed study of leases with fencing tokens for coding-agent fleets, and none of quota pacing across machines for such fleets, was found. The search was bounded, and the result is stated in Chapter 2, Section 2.11, as a limit of the search.
 
 **Findings that are not citations.** The engineering findings recorded in Chapter 2, Section 2.12 (restore rewinding fencing counters, the unfenced commit path, the independent restores of two databases, the 24-hour recovery point, unauthenticated TLS, the static offline margin, the daemon-held lease, plain SQL passwords in a configuration file) come from the pass's reading of the Orchestrator's design and code as of 3 December 2026, not from the literature, and are design observations. They were not re-checked against the code when this manuscript was drafted.
+
+## A.3 Interface-state replication sources (M.ORCH-T2914, 4 December 2026)
+
+Chapter 10 cites fourteen works beyond those of A.1 and A.2, and re-uses six at the levels recorded there (Lamport, 1978; Kulkarni et al., 2014; Helland, 2012; Anderson, 2020; Donenfeld, 2017, by way of Section 7.2; and the research log). The pass used four levels. **Text-read:** the page's own text was returned and read. **Tool-read:** the page was retrieved, but read through a fetching tool's summary of it; the two quotations in Chapter 10 (Wallace, 2019; and the paraphrased Automerge self-description) were returned by that tool as verbatim and must be re-opened before more is quoted. **Abstract-read:** an abstract or a search record of it was read. **Record:** the bibliographic record was checked on Crossref on 4 December 2026; the paper was not opened. Publisher and HAL pages for the CRDT and clock papers refused automated access, and PDF text extraction was again unavailable.
+
+**Text-read (1).** Microsoft (n.d.), SignalR configuration: the keepalive, timeout and stateful-reconnect defaults.
+
+**Tool-read (10).** Wallace (2019); Fiedler (2015a); Fiedler (2015b); Kleppmann et al. (2019), the web version of the essay (DOI, pages and venue checked on Crossref); Automerge (n.d.), both pages; Yjs (n.d.); Leach (2017); Fette and Melnikov (2011), RFC 6455, the first part of the document (abstract, ordering of fragments, Ping and Pong); Tailscale (n.d.), DERP servers; Nielsen (1993), whose attribution of the limits to Miller (1968) and Card et al. (1991) is his, not checked. All are web documents; Wallace, Fiedler and Leach are vendor or practitioner articles, not peer reviewed.
+
+**Abstract-read (1).** Boulanger, Kienzle and Verbrugge (2006): the claims (cheap tile-based filtering approximates visibility-based filtering; obstacle-aware filtering cuts updates by up to six times) come from a search engine's rendering of the abstract; the PDF was retrieved and could not be read.
+
+**Record (2).** Shapiro et al. (2011), cited for the standard state-based and operation-based characterisation, not quoted; Ellis and Gibbs (1989), cited for originating operational transformation.
+
+**Not reached.** Valve's *Source Multiplayer Networking* page (HTTP 403); no claim about Source-engine tick or interpolation figures is made. Vector clocks (Fidge, 1988; Mattern, 1989) are mentioned in the Orchestrator note only, not in this chapter.

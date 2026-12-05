@@ -25,3 +25,14 @@ Cited at record level only (the paper not opened; its abstract or record gives t
 Cited at the abstract level (thirty works; the papers were not read, because PDF text extraction failed in the pass): listed in Appendix A, Section A.2. The three agent papers (Wu et al., 2023; Hong et al., 2023; Cemri et al., 2025) are cited as arXiv preprints, their venues unconfirmed; Davis, Demirbas and Deng (2025) is cited as an arXiv preprint, its listing in *Proceedings of the ACM on Management of Data* unconfirmed.
 
 The timing requirement in Ongaro and Ousterhout (2014) was not retrieved in the pass.
+
+## 4. Interface-state replication (M.ORCH-T2914)
+
+Cited at record level only (the paper not opened; publisher and HAL pages refused automated access):
+
+- **Shapiro, Preguiça, Baquero & Zawirski (2011)**, Conflict-free replicated data types, *SSS 2011*: cited for the standard state-based and operation-based characterisation, not quoted.
+- **Ellis & Gibbs (1989)**, Concurrency control in groupware systems, *SIGMOD '89*: cited for originating operational transformation.
+
+Cited at abstract level: **Boulanger, Kienzle & Verbrugge (2006)**, Comparing interest management algorithms for massively multiplayer games: the PDF was retrieved but its text could not be extracted.
+
+Not retrieved, not cited: Valve, *Source Multiplayer Networking* (HTTP 403); no claim about Source-engine figures is made.

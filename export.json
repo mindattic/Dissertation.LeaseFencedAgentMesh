@@ -7,7 +7,7 @@
   "description": "",
   "keywords": [],
   "sources": [ "chapters/*.md" ],
-  "outputDirectory": "D:\Projects\MindAttic\ePub\MindAttic\LEASE-FENCED-AGENT-MESH",
+  "outputDirectory": "D:\\Projects\\MindAttic\\ePub\\MindAttic\\LEASE-FENCED-AGENT-MESH",
   "fileBaseName": "LEASE-FENCED-AGENT-MESH",
   "formats": [ "txt", "md", "docx", "pdf", "epub" ],
   "profile": "letter",
