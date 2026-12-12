@@ -25,3 +25,6 @@ _Nothing recorded yet._
 | DIS-T2 | 2026-12-11 | chore | closed | Exports live in the repo (exports/bundles, archived by version) instead of the shared ePub cache; exports/ root keeps the newest Lease-Fenced Agent Mesh copy | staged |
 | DIS-T3 | 2026-12-11 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
 | DIS-T4 | 2026-12-11 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
+| DIS-T5 | 2026-12-11 | docs | closed | Export V2 (chapters 1, 5, 8.1.1, 11 and the abstract written since V1) and publish it to mindattic.com/dissertations | 7e59162 |
+| DIS-T6 | 2026-12-11 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
+| DIS-T7 | 2026-12-11 | feature | open | Intake works as one: wire its features together and prove the epic's acceptance end to end | — |
