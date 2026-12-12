@@ -20,7 +20,32 @@ Neither pre-registration covers the mesh, and no result for it is claimed. The r
 
 **Correspondence.** The number of placements that needed knowledge of the plan's structure beyond a task's own requirements, which the vocabulary condition across views says should be none.
 
-TODO: the pre-registration for the two-machine acceptance run, written before any result.
+## 8.1.1 Pre-registration of the two-machine acceptance run (written 11 December 2026, before the run)
+
+This section is fixed before the run. Its bars were set after the exploratory run of Section 8.2, which informed what is realistic but is not part of the evidence; any change to a bar after the run starts is reported as a deviation, with its reason.
+
+**Set-up.** Two machines (the rig and the laptop of Section 8.2), each on the same build, on different networks, each with at least two command-line sessions under at least two model accounts, one account used on both machines. Both run the mesh's own transport with the overlay as fallback. At least two repositories have open tasks, some of whose files overlap.
+
+**Procedure.** Five working sessions of at least two hours each, on different days. In each, both machines take work through their normal allocation, and the following are injected once each at a time chosen in advance by lot: (a) the laptop's network is cut for ten minutes; (b) the laptop sleeps for twenty minutes mid-task; (c) the shared database is made unreachable from the rig for ten minutes; (d) one machine's orchestrator is killed and restarted; (e) the operator sends a prompt and edits shared interface state from each machine's windows while the other machine is watched.
+
+**Measures and bars.** Each is pass or fail; the run passes only if every one does.
+
+| # | Measure | Bar |
+|---|---|---|
+| 1 | Tasks held by two live holders at once, over every claim in the run | 0 |
+| 2 | Fenced closes, commits or pushes accepted from a stale generation | 0 (refusals are counted and each traced to its cause) |
+| 3 | During (a) to (c): claims granted or ticket rows written by the cut-off machine | 0 |
+| 4 | After (a) to (c): a task requeued before its lease plus grace expired | 0 |
+| 5 | Pacing: the shared account's combined spending past its cutoff, in any window | none past the cutoff plus the offline margin of Section 6.2 |
+| 6 | Interface state: keys differing between the machines' replicas, sampled every five minutes, excluding writes younger than 5 s | 0 at every sample |
+| 7 | Interface latency: a change in one window seen in every window on both machines | median under 250 ms, 95th percentile under 1 s |
+| 8 | Terminal mirroring: text typed on one machine seen on the other | median under 100 ms over at least 200 samples |
+| 9 | Per-window state: a selection or open dialog in one window changing any other window | 0 occurrences |
+| 10 | Peer link: share of the run the machines are linked (any path) | at least 99% outside the injected cuts |
+
+**Reported, without a bar.** Leaves closed per hour per account with one machine and with two; rejected pushes and merge conflicts per landed commit; which transport path carried the link, and for how long; every fault found, whether in the design or beneath it.
+
+**Analysis.** Measures 1 to 4 and 9 are counted from the claim table, the commit trailers and the interface's own event log; 5 from the shared burn table; 6 to 8 by the mesh's comparison and mirror checks; 10 from the gateways' link logs. Nothing is excluded after the fact except what this section excludes now.
 
 ## 8.2 First two-machine results (11 December 2026)
 
