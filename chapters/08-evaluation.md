@@ -20,7 +20,7 @@ Neither pre-registration covers the mesh, and no result for it is claimed. The r
 
 **Correspondence.** The number of placements that needed knowledge of the plan's structure beyond a task's own requirements, which the vocabulary condition across views says should be none.
 
-## 8.1.1 Pre-registration of the two-machine acceptance run (written 11 December 2026, before the run)
+### 8.1.1 Pre-registration of the two-machine acceptance run (written 11 December 2026, before the run)
 
 This section is fixed before the run. Its bars were set after the exploratory run of Section 8.2, which informed what is realistic but is not part of the evidence; any change to a bar after the run starts is reported as a deviation, with its reason.
 

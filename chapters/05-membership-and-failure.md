@@ -1,6 +1,6 @@
 # Chapter 5: Membership and Failure
 
-> **Draft.** Section 5.1 is written (M.ORCH-T3405). The rest of the chapter is still a placeholder (DNHA-T52): how a failed node or session is detected, how its leases expire and its tasks return to the ready pool, and what happens when the single writer is unreachable. Part of the moved material in Sections 4.2 and 9.1 bears on those sections.
+> **Draft.** Section 5.1 was written under M.ORCH-T3405 and Sections 5.2 to 5.6 under M.ORCH-T4847 (11 December 2026), from the design record (S6) and the built settings. Every figure below is a setting's default, chosen, not found; Chapter 9 says what has been measured.
 
 ## 5.1 Joining: the workspace is derived from GitHub
 
@@ -11,3 +11,27 @@ Nothing is copied to the node ahead of time. A repository that is on GitHub but 
 The consequence for failure is the point of the design. Because a node's workspace is a function of GitHub and not of what was installed on it, any node can take any task: a replacement machine, or a laptop that has been asleep, becomes a full member by joining and opening what it is given, and no node holds state the others cannot reconstruct. Nodes are interchangeable in the sense Chapter 3 needs for placement, and a lost node costs its uncommitted work and its in-flight leases (Section 4.1), not a workspace that someone must rebuild by hand.
 
 The limits are stated plainly. The workspace derivation covers code that is pushed: work a node has committed but not pushed, or left uncommitted, is not on GitHub and is lost with the node, which is the exposure Section 4.1 describes for commits under a stale claim. The topic is a manual tag, so a repository nobody tagged `wip` is invisible to a joining node. Pull-on-open is fast-forward only, so a diverged checkout needs a person. The step was verified from the command line on one machine (the roster of 95 repositories, a clone and a fast-forward of a behind checkout in a scratch folder); the two-machine run is step 10 of the mesh acceptance list and is not reported here as done (M.ORCH-T3347).
+
+## 5.2 Noticing that a node is gone
+
+Every node writes a heartbeat to the shared database. A peer is shown as lost when it has written none for ten minutes (`MeshPeerStaleSeconds`, 600), and every dashboard then labels it "unreachable since" the time it was last seen (M.ORCH-T2567). The rule has one qualification, and it is the one that matters: a node judges another lost only when it is not itself cut off from the database (M.ORCH-T2640). A laptop that has lost its own network sees every heartbeat stop at once; without the qualification it would declare the whole mesh dead, when the fault is its own. The observer's own connectivity is therefore part of every verdict, which is the practical form of the point that, in an asynchronous system, a missing message cannot by itself distinguish a dead peer from a slow link (Chapter 2).
+
+Being shown as lost has no effect on the peer's work. It is a label for the person, not an action: nothing is taken from a lost node because of the label. What returns its tasks is the lease, below, which expires on its own clock whether or not anyone has noticed the node is gone.
+
+## 5.3 Leases lapse, and tasks come back
+
+A claim is a lease of ten minutes (`ClaimLeaseMinutes`), renewed by the claimant's daemon every third of that (M.ORCH-T2565). A node that crashes, sleeps or loses the database stops renewing. Its lease then lapses, but the task does not return at once: a grace of thirty minutes (`ClaimOrphanGraceMinutes`) follows before any other node may claim it. The grace is the design's answer to the commonest failure in a personal mesh, a laptop lid closed for a short while: the laptop wakes inside the grace, renews, and finishes its own task, and no work is done twice. The cost is the delay of Section 9.1: a task abandoned for good waits up to forty minutes before another node takes it.
+
+A lease renewed by a daemon proves only that the daemon is alive, not that the agent is working. Renewal therefore requires progress: a session that has shown none for forty-five minutes (`MeshLeaseProgressMinutes`), or twelve hours for one marked long-running, stops renewing and releases its task (M.ORCH-T2633). When a task does return, it returns with a new generation. The old holder, if it was only slow and comes back, finds its generation refused at its next commit, push or close (Chapter 4), so a task that came back cannot be closed twice.
+
+## 5.4 When the single writer is unreachable
+
+Every claim and every ticket write goes through one database (Chapter 4), so its loss stops the whole mesh from taking new work, on every node at once; the design states that cost and chooses it (Section 9.1). What it rules out is the worse failure, divergence. While a node cannot reach the database it grants itself no claim and writes no ticket; it keeps running the work it already holds, its agents keep committing and pushing code, and the person can still read tickets from a read-only local mirror. When the database returns, no lease that lapsed during the outage frees its task until the grace period has passed from the moment of recovery, not from the lapse (`ClaimOrphanGraceMinutes`), so a node that was cut off for the whole outage has the same window to renew as a node that slept.
+
+## 5.5 Links between peers fail and heal
+
+Beside the database, nodes talk to each other directly over the mesh's own transport (Section 7.5): replicated interface state, presence, mail and remote procedure calls. These links fail far more often than the database does, and they are allowed to: nothing that decides who holds a task rides on them. Each node keeps one link per peer and redials a dropped one with a backoff from half a second to thirty seconds (`MeshLinkRetryMinMs`, `MeshLinkRetryMaxSeconds`). A link tries QUIC first; if every QUIC path fails it falls back to the peer gateway's WebSocket over TCP, and it moves back to QUIC when a path opens (M.ORCH-T4836, M.ORCH-T4839). The membership the links serve is a roster signed by the mesh's root and gossiped between peers, so a node learns of a join or a removal from whichever peer it reaches first.
+
+## 5.6 Leaving, and being removed
+
+A node leaves by `mesh remove`, which deletes its membership row and its database login, and by a revocation that the mesh's root signs and every peer applies: a revoked node's links are closed and its next request is refused, rather than its last token being left to expire (Section 7.1). A node that rotates its key keeps its old key valid for a short grace (`MeshPeerKeyGraceMinutes`, fifteen minutes), so that links in flight are not cut by an orderly rotation. What a removed node loses is only what Section 5.1 says a lost node loses: its unpushed work and its in-flight leases, which lapse and return as in Section 5.3.
