@@ -64,3 +64,7 @@ Chapter 10 cites fourteen works beyond those of A.1 and A.2, and re-uses six at 
 **Record (2).** Shapiro et al. (2011), cited for the standard state-based and operation-based characterisation, not quoted; Ellis and Gibbs (1989), cited for originating operational transformation.
 
 **Not reached.** Valve's *Source Multiplayer Networking* page (HTTP 403); no claim about Source-engine tick or interpolation figures is made. Vector clocks (Fidge, 1988; Mattern, 1989) are mentioned in the Orchestrator note only, not in this chapter.
+
+## A.4 Two-machine run sources (M.ORCH-T4826 and M.ORCH-T4840, 11 December 2026)
+
+Sections 7.5 and 8.2 cite no outside work. Their sources are the Orchestrator's own commits on `main` and the run's record on ticket M.ORCH-T4826, each read in full by the author of those sections: 46d6544a3 (T4832, key storage for TLS and QUIC), 29f31a5b0 (T4835, the gateway's firewall grant), 0c05d82ba (T4836, the WebSocket fallback), 1f5c1aee2 (T4839, the move to QUIC), 4e7cdb781 (T4838, the diagnostic's MTU check), 59cfc9343 (T4842, the dialler's stream limit), and 276f47c62, f8f338d7a and ea89a23c2 (T4825, T4827, T4829, unattended updates). The figure of 1200 bytes as QUIC's smallest datagram is RFC 9000's (Iyengar & Thomson, 2021, Section 14), cited from the standard's text as known to the author and not re-opened for this pass; it must be re-opened before it is quoted. The latency figures were computed from the fifteen mirror-check rounds recorded on M.ORCH-T4826.

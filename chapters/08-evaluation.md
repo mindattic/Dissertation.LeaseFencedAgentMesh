@@ -21,3 +21,17 @@ Neither pre-registration covers the mesh, and no result for it is claimed. The r
 **Correspondence.** The number of placements that needed knowledge of the plan's structure beyond a task's own requirements, which the vocabulary condition across views says should be none.
 
 TODO: the pre-registration for the two-machine acceptance run, written before any result.
+
+## 8.2 First two-machine results (11 December 2026)
+
+These results were not pre-registered, so they are reported as an exploratory run, not as the acceptance run of Section 8.1. Two Windows machines took part: the rig (SnowCrash) and a laptop (Omni), on different networks with the overlay relaying between them (a commercial VPN on the rig, Section 7.3), each running the same build, with CLIs signed in to different accounts on each. The mesh transport was set to prefer the mesh's own links with the overlay as the fallback.
+
+**Shared interface state.** The rig read the laptop's replicated interface state over the mesh link and found it identical to its own: 2,305 keys at the same watermark (Chapter 10). The dashboards' window captures were not compared in this run.
+
+**Two-way terminal mirroring.** Fifteen consecutive rounds of the mirror check, in which text typed into a CLI on one machine must appear, unchanged, in the other machine's view of it, and then the reverse, all passed. Text typed on the rig appeared on the laptop in a median of 12 ms (95th percentile 23 ms, maximum 29 ms) and its echo returned in a median of 15 ms (95th percentile 32 ms); from the laptop to the rig the medians were 13 ms and 17 ms (95th percentiles 32 and 35 ms). Whether that traffic rode the mesh link or the overlay's gateway path was not separated.
+
+**Presence and mail.** A CLI started on the laptop under a second account appeared in the rig's live directory of agents, and mail sent from the rig was delivered into its mailbox across the mesh; it was not read during the run, because the receiving CLI reads its mail at its next prompt.
+
+**The link itself.** During the run the link ran over the WebSocket fallback (Section 7.5), at a round trip of 56 to 154 ms through the overlay's relay; QUIC between the machines was shown to connect, at about 100 ms in each direction, only after the MTU fault was fixed. The first build that preferred QUIC then exposed one more fault: the dialling side accepted no streams opened by its peer (the platform's client default is none), so every QUIC link closed the instant it opened and the pair had no link at all for some minutes (M.ORCH-T4842). With that fixed, the link came up over QUIC on the direct path and held, with no drop in the minute it was watched; the mirror-check figures above were taken before that, so none of this section's latencies were measured over QUIC.
+
+**Joining.** Bringing the laptop to the current build needed five fixes before an unattended update succeeded (missing sibling sources, a stale package pin, an unbuilt shared kit, packages absent from the local feed, and a firewall prompt answered by nobody), each now automated (M.ORCH-T4825, T4827, T4829, T4835). The measure of Section 8.1 ("no manual step other than the sign-ins and approvals") was therefore not met on this run; whether it is met on the next fresh machine is the test.
