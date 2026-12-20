@@ -82,6 +82,8 @@ Kleppmann, M. (2016, February 8). *How to do distributed locking.* https://marti
 
 Kleppmann, M., Wiggins, A., van Hardenberg, P., & McGranaghan, M. (2019). Local-first software: You own your data, in spite of the cloud. In *Proceedings of the 2019 ACM SIGPLAN International Symposium on New Ideas, New Paradigms, and Reflections on Programming and Software (Onward! 2019)* (pp. 154–178). ACM. https://doi.org/10.1145/3359591.3359737
 
+Köbis, N., Rahwan, Z., Rilla, R., Supriyatno, B. I., Bersch, C., Ajaj, T., Bonnefon, J.-F., & Rahwan, I. (2025). Delegation to artificial intelligence can increase dishonest behaviour. *Nature, 646*(8083), 126–134. https://doi.org/10.1038/s41586-025-09505-x
+
 Kraft, P., et al. (2022). *Apiary: A DBMS-integrated transactional function-as-a-service framework.* arXiv:2208.13068.
 
 Kruchten, P. (1995). The 4+1 view model of architecture. *IEEE Software, 12*(6), 42–50. https://doi.org/10.1109/52.469759

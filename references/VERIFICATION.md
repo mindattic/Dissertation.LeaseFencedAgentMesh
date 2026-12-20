@@ -13,3 +13,7 @@ Chapter 2 and the chapters drawing on it cite forty-six further works, recorded 
 ## Interface-state replication (M.ORCH-T2914, 4 December 2026)
 
 Chapter 10 cites fourteen further works, recorded in Appendix A, Section A.3: one text-read (Microsoft, SignalR configuration), ten read through a fetching tool's summary of the retrieved page (web documents; Wallace, Fiedler and Leach are vendor or practitioner articles, not peer reviewed), one at abstract level (Boulanger et al., 2006) and two at record level (Shapiro et al., 2011; Ellis & Gibbs, 1989). The two quotations in Chapter 10 come from tool-read pages and must be re-opened before more is quoted. Six works already in the list are re-used at the levels recorded in Sections A.1 and A.2. The design the chapter describes is not built and nothing in it is measured.
+
+## Nightly passes (from 19 December 2026)
+
+Each nightly pass adds a dated line to Appendix A, Section A.5, which also holds the items still open from those passes. On 19 December 2026 one source was added: Köbis et al. (2025), *Nature*, Full text read for the parts cited (the Study 4 results and the Discussion were not read). It is cited in Sections 2.11 and 7.2. Its DOI was checked against the Crossref record.
