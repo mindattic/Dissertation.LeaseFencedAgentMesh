@@ -34,7 +34,7 @@ Beside the database, nodes talk to each other directly over the mesh's own trans
 
 ## 5.6 Leaving, and being removed
 
-A node leaves by `mesh remove`, which deletes its membership row and its database login, and by a revocation that the mesh's root signs and every peer applies: a revoked node's links are closed and its next request is refused, rather than its last token being left to expire (Section 7.1). A node that rotates its key keeps its old key valid for a short grace (`MeshPeerKeyGraceMinutes`, fifteen minutes), so that links in flight are not cut by an orderly rotation. What a removed node loses is only what Section 5.1 says a lost node loses: its unpushed work and its in-flight leases, which lapse and return as in Section 5.3.
+A node leaves by `mesh remove`, which deletes its membership row and its database login, and by a revocation that the mesh's root signs and every peer applies: a revoked node's links are closed and its next request is refused, rather than its last token being left to expire (Section 7.1). A node that rotates its key keeps its old key valid for a grace (`MeshRotateGraceHours`, 24 hours), so that links in flight are not cut by an orderly rotation. When the grace runs out each node closes a link still up on the old key and stops dialling it, on its own clock, without waiting for a newer roster (`MeshCloseRetiredKeys`, on by default; off keeps the link until the roster changes). What a removed node loses is only what Section 5.1 says a lost node loses: its unpushed work and its in-flight leases, which lapse and return as in Section 5.3.
 
 ## 5.7 A member's own machine
 
