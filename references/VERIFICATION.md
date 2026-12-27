@@ -1,6 +1,6 @@
 # Citation verification status
 
-**Last updated:** 2026-12-04 (M.ORCH-T2914, interface-state replication).
+**Last updated:** 2026-12-27 (nightly pass; see the last section).
 
 Every work cited is recorded in the verification ledger appendix, Appendix A (`chapters/90-appendix-verification-ledger.md`), at the level at which it was read: full text read, abstract or publisher page read, or record located. No source is cited as checked unless it was.
 
@@ -17,3 +17,5 @@ Chapter 10 cites fourteen further works, recorded in Appendix A, Section A.3: on
 ## Nightly passes (from 19 December 2026)
 
 Each nightly pass adds a dated line to Appendix A, Section A.5, which also holds the items still open from those passes. On 19 December 2026 one source was added: Köbis et al. (2025), *Nature*, Full text read for the parts cited (the Study 4 results and the Discussion were not read). It is cited in Sections 2.11 and 7.2. Its DOI was checked against the Crossref record.
+
+On 27 December 2026 three preprints were added. Zhu and Wang (2026) and Yan (2026, v3) were read in full by a delegated reader, except for some proofs in the first; their quotations must be checked against the page before submission. Swaminathan et al. (2026) is cited at the level the shared scratch pad records (full text read) and was not re-opened, so it is paraphrased and not quoted. They are cited in Sections 2.1, 2.11, 4.3, 7.2 and 9.1. All three DOIs were checked against DataCite.

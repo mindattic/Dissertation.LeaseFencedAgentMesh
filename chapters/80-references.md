@@ -1,6 +1,6 @@
 # References
 
-Every work below is recorded in the Source Verification Ledger (Appendix A) with the level at which it was read. The list holds the sources of the material moved from *Vision Down, Build Up* (DNHA-T54) the sources of the literature review (Chapter 2, DNHA-T52) and the sources of Chapter 10 (M.ORCH-T2914). Works marked "Not retrieved" or "record only" support no claim in the text.
+Every work below is recorded in the Source Verification Ledger (Appendix A) with the level at which it was read. The list holds the sources of the material moved from *Vision Down, Build Up* (DNHA-T54) the sources of the literature review (Chapter 2, DNHA-T52) and the sources of Chapter 10 (M.ORCH-T2914), with the later additions recorded in Section A.5. Works marked "Not retrieved" or "record only" support no claim in the text.
 
 Abadi, D. (2012). Consistency tradeoffs in modern distributed database system design: CAP is only part of the story. *Computer, 45*(2), 37–42. https://doi.org/10.1109/MC.2012.33
 
@@ -140,6 +140,8 @@ Schwarzkopf, M., Konwinski, A., Abd-El-Malek, M., & Wilkes, J. (2013). Omega: Fl
 
 Shapiro, M., Preguiça, N., Baquero, C., & Zawirski, M. (2011). Conflict-free replicated data types. In *Stabilization, Safety, and Security of Distributed Systems (SSS 2011)*, Lecture Notes in Computer Science 6976 (pp. 386–400). Springer. https://doi.org/10.1007/978-3-642-24550-3_29
 
+Swaminathan, A., Glass, C., & Kohler, K. (2026). *Cross-provider refusal of AI agents: Lessons from revocation in the web PKI* (arXiv:2612.38116) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2612.38116
+
 Tailscale. (n.d.). *DERP servers.* Retrieved 4 December 2026, from https://tailscale.com/kb/1232/derp-servers
 
 Thain, D., Tannenbaum, T., & Livny, M. (2005). Distributed computing in practice: The Condor experience. *Concurrency and Computation: Practice and Experience, 17*(2–4), 323–356. https://doi.org/10.1002/cpe.938
@@ -160,6 +162,10 @@ Wirth, N. (1971). Program development by stepwise refinement. *Communications of
 
 Wu, Q., et al. (2023). *AutoGen: Enabling next-gen LLM applications via multi-agent conversation.* arXiv:2308.08155.
 
+Yan, T. (2026). *Do user-authored permission policies improve protection against AI agent overreach?* (arXiv:2608.27443v3) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2608.27443
+
 Yjs. (n.d.). *Introduction.* Retrieved 4 December 2026, from https://docs.yjs.dev/
 
 Zhang, Y., et al. (2021). Understanding and detecting software upgrade failures in distributed systems. In *Proceedings of the 28th ACM Symposium on Operating Systems Principles (SOSP '21)* (pp. 116–131). https://doi.org/10.1145/3477132.3483577
+
+Zhu, G., & Wang, C. (2026). *Authorization revocation for long-running AI agents: Root-scoped quiescence under delegation and asynchronous execution* (arXiv:2609.21284v1) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2609.21284
